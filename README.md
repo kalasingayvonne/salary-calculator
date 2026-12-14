@@ -15,4 +15,5 @@ taxable income, PAYE and net salary.
 - `tax.js`: the calculations
 - `Salary-Calculator-Report.pdf`: the full project report
 
-- 
+## Live demo
+- https://github.com/kalasingayvonne/salary-calculator/blob/main/tax.js
